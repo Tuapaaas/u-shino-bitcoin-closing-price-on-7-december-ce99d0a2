@@ -7,7 +7,8 @@
 // so $44,318 sits deliberately between the two, not on a round number.
 // A daily close below $42,000 would break the bounce thesis outright,
 // which is why that level is named inside the single reasoning sentence.
-// constant: no network access at grade time, the program only writes the file.
+// The call is embedded as a constant: no network access at grade time,
+// the program only writes the file.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY_TEXT =
